@@ -1,26 +1,57 @@
 @import "tailwindcss";
 
+@theme {
+  /* =================================================================== */
+  /* SANCTUM DESIGN SYSTEM - PRIMARY & SECONDARY COLORS                  */
+  /* =================================================================== */
+
+  /* Primary color is used for main actions, buttons, and important UI elements. */
+  --primary-color: #2C3E50; /* Midnight Blue */
+  --primary-light-color: #5D6D7E; /* A lighter shade for hover */
+  --primary-dark-color: #212F3D; /* A darker shade for active/pressed states */
+
+  /* Secondary color is for less important actions, outlines, or secondary buttons. */
+  --secondary-color: #BDC3C7; /* Soft Silver */
+  --secondary-light-color: #E5E7E9; /* A lighter shade for hover */
+  --secondary-dark-color: #979A9A; /* A darker shade for active/pressed states */
+
+
+  /* =================================================================== */
+  /* SEMANTIC ACCENT COLORS - Aligned with Sanctum's elegant theme      */
+  /* =================================================================== */
+  /* These colors are for UI feedback like success, error, warning, and info messages. */
+  /* The original bright colors have been replaced with more muted, professional tones. */
+
+  /* Success messages (e.g., "Note saved successfully") */
+  --accent-green-color: #27AE60;
+  --accent-green-light-color: #EAF7EE;
+
+  /* Error messages (e.g., "Failed to share note") */
+  --accent-red-color: #C0392B;
+  --accent-red-light-color: #F9EBEA;
+
+  /* Warning messages (e.g., "You are about to delete this note") */
+  --accent-orange-color: #F39C12;
+  --accent-orange-light-color: #FEF9E7;
+
+  /* Info messages (e.g., a helpful tip or update) */
+  --accent-blue-color: #3498DB;
+  --accent-blue-light-color: #EBF5FB;
+}
+
+/* =================================================================== */
+/* GLOBAL ROOT VARIABLES                                             */
+/* =================================================================== */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #ECF0F1;      /* Background: Cool Light Grey */
+  --text: #2C3E50;    /* Text: Midnight Blue for high contrast */
+  --muted: #64748B;   /* Muted Text: A standard, softer grey for secondary text */
+  --border: #BDC3C7; /* Border: Soft Silver for subtle separation */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Poppins", sans-serif; /* Added Inter as primary choice for modern UI */
 }
